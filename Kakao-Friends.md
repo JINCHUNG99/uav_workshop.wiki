@@ -2,7 +2,8 @@ Welcome to the uav_workshop wiki!
 
 
 # kakao
-.
+Kakao Friends (stylized as KAKAO FRIENDS; [Korean](https://en.wikipedia.org/wiki/Korean_language): 카카오프렌즈) are featured characters based on [KakaoTalk](https://en.wikipedia.org/wiki/KakaoTalk) [emoticons](https://en.wikipedia.org/wiki/Emoticons) released in November 2012 by [Kakao](https://en.wikipedia.org/wiki/Kakao). The [copyrights](https://en.wikipedia.org/wiki/Copyright) of the characters are currently owned and managed by Kakao's subsidiary Kakao IX, which was formerly named Kakao Friends prior to an inter-subsidiary acquisition in 2018.[[1]](https://en.wikipedia.org/wiki/Kakao_Friends#cite_note-Kakao_IX-1)
+
 ## kakaofriends
 
 ### NINIZ
@@ -12,7 +13,7 @@ Welcome to the uav_workshop wiki!
 This is a list
 * jordy
 * angmond
-* kero@berony
+* kero&berony
 
 [This is th link to UAV_Workshop](https://github.com/JINCHUNG99/uav_workshop)
 
