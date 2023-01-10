@@ -15,6 +15,10 @@
 * You cannot fly near Seoul Plaza, military installations, government facilities, power plants, or areas of facilities related to national security
 * Are you interested in flying in Seoul? Read [this article](http://www.koreatimes.co.kr/www/opinion/2019/03/726_243466.html) before.
 
-![download](https://user-images.githubusercontent.com/122044452/2114
-![PS15060900534](https://user-images.githubusercontent.com/122044452/211490507-66f33545-b606-4764-b2e9-1001aed184ee.jpg)
-90046-6bede46c-629d-46f4-a64d-28f3f9c93bb5.jpg)
+
+![PS15060900534](https://user-images.githubusercontent.com/122044452/211491368-a3e70954-7f07-4350-9e54-c0689c63877d.jpg)
+
+![download](https://user-images.githubusercontent.com/122044452/211491421-7cb328fc-c79d-4be5-bc80-28bc27409a58.jpg)
+
+
+
